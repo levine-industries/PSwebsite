@@ -1,0 +1,21 @@
+# Dependencies (there are none, but keep npm honest)
+node_modules/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Originals of optimized images — keep full-resolution source files out of the
+# deployed site. Put them here if you want them tracked, or leave ignored.
+assets/img/_source/
+.gstack/

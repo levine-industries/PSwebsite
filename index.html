@@ -1,0 +1,194 @@
+<!-- GENERATED FILE — do not edit.
+     Written by build.js from content.js + template.html.
+     Edit content.js to change what this page says, then reload. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ==========================================================================
+     MARKUP TEMPLATE — no copy lives here.
+     Every double-brace token below is filled in from content.js by build.js.
+     To change what the site says, edit content.js instead of this file.
+     ========================================================================== -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Photon Spear</title>
+<meta name="description" content="Photon Spear builds space-based directed-energy systems for national security." />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Photon Spear" />
+<meta property="og:title" content="Photon Spear" />
+<meta property="og:description" content="Photon Spear builds space-based directed-energy systems for national security." />
+<meta property="og:url" content="https://photonspear.space/" />
+<meta property="og:image" content="https://photonspear.space/assets/img/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Photon Spear" />
+<meta name="twitter:description" content="Photon Spear builds space-based directed-energy systems for national security." />
+<meta name="theme-color" content="#010101" />
+<link rel="canonical" href="https://photonspear.space/" />
+
+<!-- Favicons keep the logo's dark plate on purpose: a white-on-transparent
+     mark would disappear against the light browser tab strip. -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="assets/img/icon-512.png" />
+<link rel="apple-touch-icon" href="assets/img/icon-180.png" />
+
+<!-- Preload the display face: it renders the hero headline, so it is on the
+     critical path. The label face is small and can arrive normally. -->
+<link
+  rel="preload"
+  href="assets/fonts/inter-tight-latin.woff2"
+  as="font"
+  type="font/woff2"
+  crossorigin
+/>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- 07  Navigation -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="Photon Spear — home">
+    <img class="nav__mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true" />
+    <span>Photon Spear</span>
+  </a>
+
+  <!-- Centre links. Built in build.js, wrapper included, so removing
+       `nav.links` from content.js removes the whole group. -->
+
+  <a class="nav__cta" href="#contact">Get in touch</a>
+</header>
+
+<main id="main">
+  <!-- 08  Hero -->
+  <section class="hero wrap" id="top">
+    <div class="hero__media media">
+      <img
+        src="assets/img/hero.jpg"
+        alt=""
+        aria-hidden="true"
+        fetchpriority="high"
+        decoding="async"
+      />
+    </div>
+
+    <!-- The logo is a roughly 1:3 vertical mark, so it reads best given real
+         vertical space. Sitting between the hero photograph and the headline,
+         it anchors the frame and carries the brand before any copy is read.
+         Delete this block to remove it; nothing else depends on it. -->
+    <img
+      class="hero__logo"
+      src="assets/img/logo-hero.png"
+      alt=""
+      aria-hidden="true"
+      decoding="async"
+    />
+
+    <div class="hero__inner">
+      <div class="grid">
+        <!-- Optional, like the nav links: no `hero.eyebrow` in content.js and
+             the paragraph is omitted rather than rendered empty. -->
+
+        <h1 class="hero__title reveal" data-delay="1">PhotonSpear</h1>
+
+        <p class="hero__sub reveal" data-delay="2">Photon Spear builds directed-energy systems for defense.</p>
+      </div>
+
+      <div class="hero__foot">
+        <a class="label hero__scroll" href="#contact">
+          <svg viewBox="0 0 12 12" aria-hidden="true" fill="none">
+            <path
+              d="M6 1 V11 M2 7 L6 11 L10 7"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+          </svg>
+          <span>Scroll</span>
+        </a>
+        <p class="label">Est. 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09-12  Thesis, capability pillars, approach, and statement. Each of
+       these is optional: the whole section, wrapper included, is built in
+       build.js so that removing the matching entry from content.js removes the
+       section rather than leaving an empty shell behind. The hero and the
+       contact section below are the two that always ship. -->
+
+  <!-- 13  Contact -->
+  <section class="section wrap contact" id="contact">
+    <div class="grid">
+      <p class="label contact__label reveal">01 — Contact</p>
+
+      <div class="contact__body">
+        <h2 class="reveal">Talk to us.</h2>
+
+        <p class="reveal" data-delay="1">We say little publicly for now. If you are an engineer, a partner, or a program office, we would rather talk directly.</p>
+
+        <!-- Static site: no backend, so this is a mail link rather than a form.
+             To use a hosted form service instead, replace this anchor with the
+             provider's form markup. -->
+        <a class="contact__mail reveal" data-delay="2" href="mailto:info@photonspear.space">info@photonspear.space</a>
+      </div>
+    </div>
+
+      <div class="section-next-wrap">
+        <a class="section-next" href="#top" aria-label="Back to top">
+          <span class="label">Back to top</span>
+          <span class="section-next__icon">
+            <svg viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M6 11 V1 M2 5 L6 1 L10 5" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </span>
+        </a>
+      </div>
+  </section>
+</main>
+
+<!-- 14  Footer -->
+<footer class="footer">
+  <div class="footer__top">
+    <a class="nav__brand" href="#top">
+      <img class="nav__mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true" />
+      <span>Photon Spear</span>
+    </a>
+
+    <div class="footer__cols">
+      <div class="footer__col">
+        <p class="label">Site</p>
+        <ul>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <p class="label">Contact</p>
+        <ul>
+          <li><a href="mailto:info@photonspear.space">info@photonspear.space</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <p class="label">Location</p>
+        <ul>
+          <li><span>United States</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year">2026</span> Photon Spear</p>
+    <p>All rights reserved</p>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
